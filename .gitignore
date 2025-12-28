@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# Data (don’t upload the dataset)
+data/
+models/*.csv
+models/*.parquet
+
+# Large binaries (keep if you want, but usually avoid)
+models/*.npy
+models/*.ann
+
+# Streamlit cache
+.streamlit/
